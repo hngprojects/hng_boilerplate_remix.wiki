@@ -27,7 +27,7 @@
 
 #### Container Management
 
-- Each `docker-compose.yml` file is configured to spin up two Docker containers for the frontend application, except for the staging environment, it only spins up one Docker container .
+- Each `docker-compose.yml` file is configured to spin up two Docker containers for the frontend application, except for the staging environment, it only spins up one Docker container.
 - Running `docker-compose up` results in a total of five containers (two for development, one for staging, and two for production).
 - This setup ensures high availability by allowing updates to be applied to one container while the other continues to serve traffic, thus preventing downtime.
 - NGINX is configured for both load balancing and reverse proxying, ensuring efficient request routing and that no single container becomes overwhelmed.
