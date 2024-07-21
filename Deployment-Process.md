@@ -1,10 +1,5 @@
 ### Deployment Process
 
-#### DNS Configuration
-
-1. **Configure DNS Records**:
-   - We set up DNS records for `deployment.remixjs.boilerplate.hng.tech`, `staging.remixjs.boilerplate.hng.tech`, and `remixjs.boilerplate.hng.tech` to point to your server.
-
 #### Accessing Deployed Projects
 
 - **Development Environment**: Accessible at [Deployment](http://91.229.239.118:4100)
