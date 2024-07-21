@@ -7,9 +7,9 @@
 
 #### Accessing Deployed Projects
 
-- **Development Environment**: Accessible at [https://deployment.remixjs.boilerplate.hng.tech](https://deployment.remixjs.boilerplate.hng.tech)
-- **Staging Environment**: Accessible at [https://staging.remixjs.boilerplate.hng.tech](https://staging.remixjs.boilerplate.hng.tech)
-- **Production Environment**: Accessible at [https://remixjs.boilerplate.hng.tech](https://remixjs.boilerplate.hng.tech)
+- **Development Environment**: Accessible at [Deployment](http://91.229.239.118:4100)
+- **Staging Environment**: Accessible at [Staging](http://91.229.239.118:4200)
+- **Production Environment**: Accessible at [Production](https://remixjs.boilerplate.hng.tech)
 
 #### Ensuring Uptime
 
